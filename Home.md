@@ -1,15 +1,13 @@
-# Welcome to beaconspoject wiki
-
 Welcome to the beaconsproject wiki!
 
 ## Architecture
-- [Schemas](/Schemas)
+- [Schemas](/Schemas.md)
 
 ## API
-- [Client](/Client)
-- [Beacon](/Beacon)
-- [Content](/Content)
-- [User](/User)
+- [Client](/Client.md)
+- [Beacon](/Beacon.md)
+- [Content](/Content.md)
+- [User](/User.md)
 
 ## Microservices
-- [Communication-Kafka](/Communication-Kafka)
+- [Communication-Kafka](/Communication-Kafka.md)
