@@ -11,3 +11,6 @@ Welcome to the beaconsproject wiki!
 
 ## Microservices
 - [Communication-Kafka](https://github.com/issarompion/beaconsproject/wiki/Communication-Kafka)
+
+## Technology
+- [About Beacon](https://github.com/issarompion/beaconsproject/wiki/BeaconTechno)
