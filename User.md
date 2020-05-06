@@ -1,4 +1,4 @@
-# Beacon
+# IUser
 
 ## Spécification
 

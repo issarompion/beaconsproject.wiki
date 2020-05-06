@@ -1,13 +1,13 @@
 Welcome to the beaconsproject wiki!
 
 ## Architecture
-- [Schemas](https://github.com/issarompion/beaconsproject/wiki/Schemas.md)
+- [Schemas](https://github.com/issarompion/beaconsproject/wiki/Schemas)
 
 ## API
-- [Client](https://github.com/issarompion/beaconsproject/wiki/Client.md)
-- [Beacon](https://github.com/issarompion/beaconsproject/wiki/Beacon.md)
-- [Content](https://github.com/issarompion/beaconsproject/wiki/Content.md)
-- [User](https://github.com/issarompion/beaconsproject/wiki/User.md)
+- [Client](https://github.com/issarompion/beaconsproject/wiki/Client)
+- [Beacon](https://github.com/issarompion/beaconsproject/wiki/Beacon)
+- [Content](https://github.com/issarompion/beaconsproject/wiki/Content)
+- [User](https://github.com/issarompion/beaconsproject/wiki/User)
 
 ## Microservices
-- [Communication-Kafka](https://github.com/issarompion/beaconsproject/wiki/Communication-Kafka.md)
+- [Communication-Kafka](https://github.com/issarompion/beaconsproject/wiki/Communication-Kafka)

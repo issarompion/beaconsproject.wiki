@@ -1,5 +1,3 @@
-# Schemas
-
 ## Architecture
 
 <img src="images/Architecture.png" alt="drawing" width="750"/>

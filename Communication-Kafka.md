@@ -1,5 +1,3 @@
-# Communication Kafka
-
 ## Authentification
 
 `topic : 'auth'`
