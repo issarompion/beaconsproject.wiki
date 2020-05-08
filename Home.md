@@ -9,7 +9,7 @@ GIT_URL=https://github.com/issarompion/beaconsproject
 
 DB_PORT=27017
 DB_URL=mongodb://localhost
-DB_NAME=activiot
+DB_NAME=your_db_name
 
 API_URL=localhost
 API_PORT=3000
@@ -33,10 +33,10 @@ KAFKA_ACTION_LOGOUT=logout
 
 JWT_KEY=activiot
 
-GOOGLE_MAPS_ANDROID_API_KEY=YOUR_GOOGLE_MAPS_ANDROID_API_KEY
-GOOGLE_MAPS_IOS_API_KEY=YOUR_GOOGLE_MAPS_IOS_API_KEY
+GOOGLE_MAPS_ANDROID_API_KEY=your_google_maps_android_api_key
+GOOGLE_MAPS_IOS_API_KEY=your_google_maps_ios_api_key
 
-BEACON_IDENTIFIER=activiot
+BEACON_IDENTIFIER=your_beacon_identifier
 ```
 
 
