@@ -51,7 +51,7 @@ GET `/users`.
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
-| value     |        IClient[]        |      array of users |
+| value     |        IUser[]        |      array of users |
 
 
 ## Login
@@ -95,7 +95,7 @@ GET `/users/me`.
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
-| value     |        IClient        |      user found |
+| value     |        IUSer        |      user found |
 
 
 ## Logout
