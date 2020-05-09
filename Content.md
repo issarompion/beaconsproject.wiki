@@ -1,6 +1,6 @@
 # IContent
 
-## Spécification
+## Specification
 
 **id_content** : `string`,
 
@@ -20,7 +20,7 @@ POST `/clients/:clientId/beacons/:beaconId/contents`.
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
-### Paramètre
+### Field
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
@@ -52,7 +52,7 @@ GET `/clients/:clientId/beacons/:beaconId/contents`.
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
-### Paramètre
+### Field
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
@@ -76,7 +76,7 @@ GET `/clients/:clientId/beacons/:beaconId/contents/:contentId`.
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
-### Paramètre
+### Field
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
@@ -101,7 +101,7 @@ DELETE `/clients/:clientId/beacons/:beaconId/contents/:contentId`.
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
-### Paramètre
+### Field
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
@@ -127,7 +127,7 @@ PUT `/clients/:clientId/beacons/:beaconId/contents/:contentId`.
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
-### Paramètre
+### Field
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |

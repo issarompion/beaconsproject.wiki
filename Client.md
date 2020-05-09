@@ -1,6 +1,6 @@
 # IClient
 
-## Spécification
+## Specification
 
 **id_client** : `string`,
 
@@ -73,7 +73,7 @@ GET `/clients/:clientId`.
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
-### Paramètre
+### Field
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
@@ -96,7 +96,7 @@ DELETE `/clients/:clientId`.
 | ------------- | ------------- | --------- |
 | Content-type     |        client        |      application/json |
 
-### Paramètre
+### Field
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
@@ -120,7 +120,7 @@ PUT `/clients/:clientId`.
 | ------------- | ------------- | --------- |
 | Content-type     |        client        |      application/json |
 
-### Paramètre
+### Field
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |

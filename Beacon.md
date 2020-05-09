@@ -1,6 +1,6 @@
 # IBeacon
 
-## Spécification
+## Specification
 
 **id_beacon** : `string`,
 
@@ -26,7 +26,7 @@ POST `/clients/:clientId/beacons`.
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
-### Paramètre
+### Field
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
@@ -59,7 +59,7 @@ GET `/clients/:clientId/beacons`.
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
-### Paramètre
+### Field
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
@@ -82,7 +82,7 @@ GET `clients/:clientId/beacons/:beaconId`.
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
-### Paramètre
+### Field
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
@@ -106,7 +106,7 @@ DELETE `clients/:clientId/beacons/:beaconId`.
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
-### Paramètre
+### Field
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
@@ -131,7 +131,7 @@ PUT `clients/:clientId/beacons/:beaconId`.
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
-### Paramètre
+### Field
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |

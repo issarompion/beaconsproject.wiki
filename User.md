@@ -1,6 +1,6 @@
 # IUser
 
-## Spécification
+## Specification
 
 **id_user** : `string`,
 
