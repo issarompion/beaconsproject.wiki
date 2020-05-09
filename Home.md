@@ -35,6 +35,7 @@ JWT_KEY=activiot
 
 GOOGLE_MAPS_ANDROID_API_KEY=your_google_maps_android_api_key
 GOOGLE_MAPS_IOS_API_KEY=your_google_maps_ios_api_key
+GOOGLE_MAPS_BROWSER_API_KEY=your_google_maps_browser_key
 
 BEACON_IDENTIFIER=your_beacon_identifier
 ```
