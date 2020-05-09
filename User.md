@@ -8,6 +8,8 @@
 
 **email** : `string`,
 
+**token** : `string`,
+
 **id_client** : `string`,
 
 ## Features
@@ -76,7 +78,6 @@ POST `/users/login`.
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | value     |        IUser        |       user logged |
-| token     |        string        |       token created |
 
 
 ## Read
@@ -95,7 +96,7 @@ GET `/users/me`.
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
-| value     |        IUSer        |      user found |
+| value     |        IUser        |      user found |
 
 
 ## Logout
