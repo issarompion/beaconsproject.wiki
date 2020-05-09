@@ -20,13 +20,13 @@ POST `/users`.
 
 ### Header
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
 ### Body
 
-| Champ      |     Type    |   Description |
+| Field      |     Type    |   Description |
 | ------------- | ------------- | --------- |
 | name        |        string        |      name of the user |
 | email        |        string        |      email of the user |
@@ -35,7 +35,7 @@ POST `/users`.
 
 ### Success 200
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | body     |        IUser        |       user created |
 
@@ -45,13 +45,13 @@ GET `/users`.
 
 ### Header
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
 ### Success 200
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | body     |        IUser[]        |      array of users |
 
@@ -62,20 +62,20 @@ POST `/users/login`.
 
 ### Header
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
 ### Body
 
-| Champ      |     Type    |   Description |
+| Field      |     Type    |   Description |
 | ------------- | ------------- | --------- |
 | email        |        string        |      email of the user |
 | password        |        string        |      password of the user |
 
 ### Success 200
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | body     |        IUser        |       user logged |
 
@@ -86,7 +86,7 @@ GET `/users/me`.
 
 ### Header
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 | Authorization     |        string        |      token |
@@ -94,7 +94,7 @@ GET `/users/me`.
 
 ### Success 200
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | body     |        IUser        |      user found |
 
@@ -105,7 +105,7 @@ POST `/users/login`.
 
 ### Header
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 | Authorization     |        string        |      token |
@@ -113,6 +113,6 @@ POST `/users/login`.
 
 ### Success 200
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | body     |        string        |       logout success |

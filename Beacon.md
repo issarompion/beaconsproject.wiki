@@ -22,19 +22,19 @@ POST `/clients/:clientId/beacons`.
 
 ### Header
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
 ### Field
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | clientId     |        string        |      id of the client of the beacon |
 
 ### Body
 
-| Champ      |     Type    |   Description |
+| Field      |     Type    |   Description |
 | ------------- | ------------- | --------- |
 | name        |        string        |      name of the beacon |
 | uuid        |        string        |      uuid of the beacon |
@@ -45,7 +45,7 @@ POST `/clients/:clientId/beacons`.
 
 ### Success 200
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | body     |        IBeacon        |       beacon created |
 
@@ -55,19 +55,19 @@ GET `/clients/:clientId/beacons`.
 
 ### Header
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
 ### Field
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | clientId     |        string        |      id of the client of the beacon |
 
 ### Success 200
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | body     |        IBeacon[]        |      array of beacons |
 
@@ -78,20 +78,20 @@ GET `clients/:clientId/beacons/:beaconId`.
 
 ### Header
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
 ### Field
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | clientId     |        string        |      id of the client of the beacon |
 | beaconId     |        string        |      id of the beacon to read |
 
 ### Success 200
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | body     |        IBeacon        |      beacon found |
 
@@ -102,13 +102,13 @@ DELETE `clients/:clientId/beacons/:beaconId`.
 
 ### Header
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
 ### Field
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | clientId     |        string        |      id of the client of the beacon |
 | beaconId     |        string        |      id of the beacon to delete |
@@ -116,7 +116,7 @@ DELETE `clients/:clientId/beacons/:beaconId`.
 
 ### Success 200
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | body     |        IBeacon        |      beacon deleted |
 
@@ -127,13 +127,13 @@ PUT `clients/:clientId/beacons/:beaconId`.
 
 ### Header
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
 ### Field
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | clientId     |        string        |      id of the client of the beacon |
 | beaconId     |        string        |      id of the beacon to update |
@@ -141,6 +141,6 @@ PUT `clients/:clientId/beacons/:beaconId`.
 
 ### Success 200
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | body     |        IBeacon        |      beacon updated |

@@ -24,13 +24,13 @@ POST `/clients`.
 
 ### Header
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
 ### Body
 
-| Champ      |     Type    |   Description |
+| Field      |     Type    |   Description |
 | ------------- | ------------- | --------- |
 | name        |        string        |      name of the client |
 | url        |        string        |      website of the client |
@@ -42,7 +42,7 @@ POST `/clients`.
 
 ### Success 200
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | body     |        IClient        |       client created |
 
@@ -52,13 +52,13 @@ GET `/clients`.
 
 ### Header
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
 ### Success 200
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | body     |        IClient[]        |      array of clients |
 
@@ -69,19 +69,19 @@ GET `/clients/:clientId`.
 
 ### Header
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
 ### Field
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | clientId     |        string        |      id of the client to read |
 
 ### Success 200
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | body     |        IClient        |      client found |
 
@@ -92,20 +92,20 @@ DELETE `/clients/:clientId`.
 
 ### Header
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | Content-type     |        client        |      application/json |
 
 ### Field
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | clientId     |        string        |      id of the client to delete |
 
 
 ### Success 200
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | body     |        IClient        |      client deleted |
 
@@ -116,19 +116,19 @@ PUT `/clients/:clientId`.
 
 ### Header
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | Content-type     |        client        |      application/json |
 
 ### Field
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | clientId     |        string        |      id of the client to update |
 
 
 ### Success 200
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | body    |        IClient        |      client updated |

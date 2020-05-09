@@ -16,20 +16,20 @@ POST `/clients/:clientId/beacons/:beaconId/contents`.
 
 ### Header
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
 ### Field
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | clientId     |        string        |      id of the client of the beacon |
 | beaconId     |        string        |      id of the beacon of the content |
 
 ### Body
 
-| Champ      |     Type    |   Description |
+| Field      |     Type    |   Description |
 | ------------- | ------------- | --------- |
 | content        |        string        |      content of the beacon |
 | id_beacon        |        string        |      id of the beacon |
@@ -38,7 +38,7 @@ POST `/clients/:clientId/beacons/:beaconId/contents`.
 
 ### Success 200
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | body     |        IContent        |       beacon created |
 
@@ -48,20 +48,20 @@ GET `/clients/:clientId/beacons/:beaconId/contents`.
 
 ### Header
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
 ### Field
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | clientId     |        string        |      id of the client of the beacon |
 | beaconId     |        string        |      id of the beacon of the content |
 
 ### Success 200
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | body     |        IContent[]        |      array of contents |
 
@@ -72,13 +72,13 @@ GET `/clients/:clientId/beacons/:beaconId/contents/:contentId`.
 
 ### Header
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
 ### Field
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | clientId     |        string        |      id of the client of the beacon |
 | beaconId     |        string        |      id of the beacon of the content |
@@ -86,7 +86,7 @@ GET `/clients/:clientId/beacons/:beaconId/contents/:contentId`.
 
 ### Success 200
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | body     |        IContent        |      content found |
 
@@ -97,13 +97,13 @@ DELETE `/clients/:clientId/beacons/:beaconId/contents/:contentId`.
 
 ### Header
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
 ### Field
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | clientId     |        string        |      id of the client of the beacon |
 | beaconId     |        string        |      id of the beacon of the content |
@@ -112,7 +112,7 @@ DELETE `/clients/:clientId/beacons/:beaconId/contents/:contentId`.
 
 ### Success 200
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | body     |        IContent        |      content deleted |
 
@@ -123,13 +123,13 @@ PUT `/clients/:clientId/beacons/:beaconId/contents/:contentId`.
 
 ### Header
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | Content-type     |        string        |      application/json |
 
 ### Field
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | clientId     |        string        |      id of the client of the beacon |
 | beaconId     |        string        |      id of the beacon of the content |
@@ -138,6 +138,6 @@ PUT `/clients/:clientId/beacons/:beaconId/contents/:contentId`.
 
 ### Success 200
 
-| Champ     |     Type   |   Description |
+| Field     |     Type   |   Description |
 | ------------- | ------------- | --------- |
 | body     |        IContent       |      content updated |
