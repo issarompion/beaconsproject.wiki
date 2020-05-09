@@ -31,7 +31,7 @@ KAFKA_ACTION_CREATE=create
 KAFKA_ACTION_LOGIN=login
 KAFKA_ACTION_LOGOUT=logout
 
-JWT_KEY=activiot
+JWT_KEY=your_jwt_key
 
 GOOGLE_MAPS_ANDROID_API_KEY=your_google_maps_android_api_key
 GOOGLE_MAPS_IOS_API_KEY=your_google_maps_ios_api_key
