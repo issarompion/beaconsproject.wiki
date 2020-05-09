@@ -40,7 +40,7 @@ POST `/clients/:clientId/beacons/:beaconId/contents`.
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
-| value     |        IContent        |       beacon created |
+| body     |        IContent        |       beacon created |
 
 ## List
 
@@ -63,7 +63,7 @@ GET `/clients/:clientId/beacons/:beaconId/contents`.
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
-| value     |        IContent[]        |      array of contents |
+| body     |        IContent[]        |      array of contents |
 
 
 ## Read
@@ -88,7 +88,7 @@ GET `/clients/:clientId/beacons/:beaconId/contents/:contentId`.
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
-| value     |        IContent        |      content found |
+| body     |        IContent        |      content found |
 
 
 ## Delete
@@ -114,7 +114,7 @@ DELETE `/clients/:clientId/beacons/:beaconId/contents/:contentId`.
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
-| value     |        IContent        |      content deleted |
+| body     |        IContent        |      content deleted |
 
 
 ## PUT
@@ -140,4 +140,4 @@ PUT `/clients/:clientId/beacons/:beaconId/contents/:contentId`.
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
-| value     |        IContent       |      content updated |
+| body     |        IContent       |      content updated |

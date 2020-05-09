@@ -37,7 +37,7 @@ POST `/users`.
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
-| value     |        IUser        |       user created |
+| body     |        IUser        |       user created |
 
 ## List
 
@@ -53,7 +53,7 @@ GET `/users`.
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
-| value     |        IUser[]        |      array of users |
+| body     |        IUser[]        |      array of users |
 
 
 ## Login
@@ -77,7 +77,7 @@ POST `/users/login`.
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
-| value     |        IUser        |       user logged |
+| body     |        IUser        |       user logged |
 
 
 ## Read
@@ -96,7 +96,7 @@ GET `/users/me`.
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
-| value     |        IUser        |      user found |
+| body     |        IUser        |      user found |
 
 
 ## Logout
@@ -115,4 +115,4 @@ POST `/users/login`.
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
-| value     |        string        |       logout success |
+| body     |        string        |       logout success |

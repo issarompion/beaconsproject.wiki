@@ -44,7 +44,7 @@ POST `/clients`.
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
-| value     |        IClient        |       client created |
+| body     |        IClient        |       client created |
 
 ## List
 
@@ -60,7 +60,7 @@ GET `/clients`.
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
-| value     |        IClient[]        |      array of clients |
+| body     |        IClient[]        |      array of clients |
 
 
 ## Read
@@ -83,7 +83,7 @@ GET `/clients/:clientId`.
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
-| value     |        IClient        |      client found |
+| body     |        IClient        |      client found |
 
 
 ## Delete
@@ -107,7 +107,7 @@ DELETE `/clients/:clientId`.
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
-| value     |        IClient        |      client deleted |
+| body     |        IClient        |      client deleted |
 
 
 ## PUT
@@ -131,4 +131,4 @@ PUT `/clients/:clientId`.
 
 | Champ     |     Type   |   Description |
 | ------------- | ------------- | --------- |
-| value    |        IClient        |      client updated |
+| body    |        IClient        |      client updated |
