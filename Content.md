@@ -1,14 +1,18 @@
-# IContent
+## Concept
 
-## Specification
+A **Content** is the content of a Beacon.
 
-**id_content** : `string`,
+Example: The "Fruits & Vegetables" Beacon has contents on fruit and vegetable promotions. One Content is on the promotion of oranges added July 14, 2020 at 3:00 p.m.
 
-**content** : `string`,
+## IContent
+
+**id_content** : `string`
+
+**content** : `string`
 
 **id_beacon** : `string`
 
-**timestamp** : `number`,
+**timestamp** : `number`
 
 ## Features
 

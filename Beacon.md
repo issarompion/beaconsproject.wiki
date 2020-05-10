@@ -1,18 +1,22 @@
-# IBeacon
+## Concept
 
-## Specification
+A **Beacon** is a bluetooth beacon using BLE technology.
 
-**id_beacon** : `string`,
+Example: "Carrefour Cesson" Client has several beacons per department. A Beacon is "Fruits & Vegetables" in the fruits and vegetables department
 
-**uuid** : `string`,
+## IBeacon
 
-**name** : `string`,
+**id_beacon** : `string`
 
-**major** : `number`,
+**uuid** : `string`
 
-**minor** : `number`,
+**name** : `string`
 
-**id_client** : `string`,
+**major** : `number`
+
+**minor** : `number`
+
+**id_client** : `string`
 
 **id_content** : `string`
 

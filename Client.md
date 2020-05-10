@@ -1,18 +1,22 @@
-# IClient
+## Concept
 
-## Specification
+A **Client** is an establishment (museum, school, supermarket ...) where there are beacons.
 
-**id_client** : `string`,
+Example: Carrefour wants to use Beaconsproject, the supermarket "Carrefour Cesson" in the city of Cesson is a Client.
 
-**name** : `string`,
+##  IClient
 
-**url** : `string`,
+**id_client** : `string`
 
-**img** : `string`,
+**name** : `string`
 
-**lat** : `number`,
+**url** : `string`
 
-**lng** : `number`,
+**img** : `string`
+
+**lat** : `number`
+
+**lng** : `number`
 
 **address**: `string`
 

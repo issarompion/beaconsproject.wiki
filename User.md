@@ -1,16 +1,24 @@
-# IUser
+## Concept
 
-## Specification
+A **User** is a user of the beacon management application "app". On this application there are: 
+- Admins who manage (create, delete, update ...) the clients of a Beaconsproject
+- Beacon managers who manages beacon and their contents (create, delete, update ...) of a Client
 
-**id_user** : `string`,
+Example: 
+- An "Admin" User created the "Carrefour Cesson" Client.
+- A "Beacon manager" User of the Client "Carrefour Cesson" creates a Beacon "Fruits & Vegetables" and adds a Content on a promotion of oranges.
 
-**name** : `string`,
+## IUser
 
-**email** : `string`,
+**id_user** : `string`
 
-**token** : `string`,
+**name** : `string`
 
-**id_client** : `string`,
+**email** : `string`
+
+**token** : `string`
+
+**id_client** : `string`
 
 ## Features
 
