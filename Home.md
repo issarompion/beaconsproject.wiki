@@ -5,7 +5,7 @@ Welcome to the beaconsproject wiki!
 ```
 PROJECT_NAME=beaconsprojet
 PROJECT_VERSION=1.0
-GIT_URL=https://github.com/issarompion/beaconsproject
+GIT=https://github.com/issarompion/beaconsproject.git
 
 DB_PORT=27017
 DB_URL=mongodb://localhost
