@@ -83,6 +83,7 @@ $ npm run start:webserver
 
 #### Prod
 
+First, you need to push your git repo online and and it in the .env file.
 Start a container [Docker](https://docs.docker.com/get-docker/) of a microservice after having built its image
 
 ### Example with microservice webserver
