@@ -28,7 +28,7 @@ $ vim .env
 ```
 PROJECT_NAME=your_project_name
 PROJECT_VERSION=1.0
-GIT=https://github.com/issarompion/beaconsproject.git
+GIT=https://github.com/your_user_name/your_projet_name.git
 
 DB_PORT=27017
 DB_URL=mongodb://localhost
