@@ -126,7 +126,7 @@ $ npm run serve
 ```bash
 $ cd your_project_name/beacon
 $ npm install
-$ npm run prepare:ios
+$ npm run prod:ios
 ```
 
 #### Prod Android
@@ -134,5 +134,5 @@ $ npm run prepare:ios
 ```bash
 $ cd your_project_name/beacon
 $ npm install
-$ npm run prepare:android
+$ npm run prod:android
 ```
