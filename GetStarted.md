@@ -14,7 +14,7 @@ $ bin/kafka-topics.sh --create --bootstrap-server localhost:9092 --replication-f
 
 Install [Kafka](https://docs.mongodb.com/manual/installation/) on your environment, start a mongo service and create a database `your_db_name`
 
-## Setup .env
+## Setup environment
 
 Clone the repo and create a .env file in the project directory :
 ```bash
@@ -83,7 +83,7 @@ $ npm run start:webserver
 
 #### Prod
 
-Start a container [Docker] (https://docs.docker.com/get-docker/) of a microservice after having built its image
+Start a container [Docker](https://docs.docker.com/get-docker/) of a microservice after having built its image
 
 ### Example with microservice webserver
 
