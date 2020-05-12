@@ -1,4 +1,4 @@
-You can the applications [iBKS Config Tool](https://apps.apple.com/fr/app/ibks-config-tool/id929525388) (On real beacon) or [MyBeacon](https://apps.apple.com/fr/app/ibks-config-tool/id929525388) (On a phone) to configure your beacons settings (uuid, minor, major)
+You can use the applications [iBKS Config Tool](https://apps.apple.com/fr/app/ibks-config-tool/id929525388) (On real beacon) or [MyBeacon](https://apps.apple.com/fr/app/ibks-config-tool/id929525388) (On a phone) to configure your beacons settings (uuid, minor, major)
 
 ## Setup Kafka
 
